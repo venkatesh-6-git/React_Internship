@@ -1,0 +1,58 @@
+.container{
+  display:flex;
+  flex-wrap: wrap;
+  gap:30px;
+}
+
+.card{
+  margin-top:10px;
+  height:700px;
+  width:400px;
+  border:2px solid black;
+  padding:5px;
+  box-sizing: border-box;
+  overflow:auto;
+  margin-bottom:20px;
+  margin-left:10px;
+}
+
+.img{
+  margin-left: 80px;
+  margin-top:20px;
+}
+
+.register,.login{
+  height:500px;
+  width:500px;
+  border:1px solid black;
+  margin-left:400px;
+  margin-top:50px;
+  border-radius: 10px;
+}
+.fields{
+  margin-left: 100px;
+}
+
+input{
+  height:50px;
+  width:300px;
+}
+.nav_container{
+
+  display:flex;
+  gap:100px;
+  height:100px;
+  background-color: rgb(146, 228, 228);
+}
+
+
+.nav_card{
+  margin-top:40px;
+
+  
+}
+
+.footer{
+  background-color: black;
+  height:200px;
+}
